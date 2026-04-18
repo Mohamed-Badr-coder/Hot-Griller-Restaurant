@@ -1,0 +1,1798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#0a0908" />
+
+<title>Hot Griller — The Ultimate Charcoal Grill Experience in Sharjah</title>
+<meta name="description" content="Hot Griller Restaurant in Bu Tina, Sharjah. Charcoal-grilled meats, fusion fast food, biryanis, and fresh juices — open 24 hours a day." />
+<meta name="keywords" content="Hot Griller, Sharjah restaurant, charcoal grill, shawarma, biryani, Bu Tina, 24 hours, Al Faham" />
+<meta name="robots" content="index, follow" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="restaurant" />
+<meta property="og:title" content="Hot Griller — Charcoal Grill Experience in Sharjah" />
+<meta property="og:description" content="Flame-kissed meats, fresh juices, and 24-hour kitchen in Bu Tina, Sharjah." />
+<meta property="og:image" content="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=1200&auto=format&fit=crop" />
+<meta property="og:locale" content="en_AE" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Hot Griller — Sharjah" />
+<meta name="twitter:description" content="Charcoal-grilled. Open 24/7. Bu Tina, Sharjah." />
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0908'/%3E%3Cpath d='M16 6c-2 4-6 5-6 11a6 6 0 0 0 12 0c0-3-2-5-2-5s-1 2-2 2c0-3-2-5-2-8z' fill='%23ff8c42'/%3E%3C/svg%3E" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<!-- JSON-LD structured data (local SEO) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Hot Griller Restaurant",
+  "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=1200",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "212 Al Zahra'a Street, Bu Tina",
+    "addressLocality": "Sharjah",
+    "addressCountry": "AE"
+  },
+  "servesCuisine": ["Arabic", "Indian", "Continental"],
+  "openingHours": "Mo-Su 00:00-23:59",
+  "priceRange": "$$",
+  "telephone": "+971501234567"
+}
+</script>
+
+<style>
+/* ========================================================================
+   RESET + BASE
+======================================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+img, svg { display: block; max-width: 100%; }
+button { background: none; border: none; cursor: pointer; font-family: inherit; color: inherit; padding: 0; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; margin: 0; padding: 0; }
+
+/* ========================================================================
+   TOKENS
+======================================================================== */
+:root {
+  /* Palette */
+  --bg-0:    #0a0908;
+  --bg-1:    #14110f;
+  --bg-2:    #1e1a17;
+  --surface: rgba(255, 255, 255, 0.04);
+  --border:  rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 140, 66, 0.25);
+
+  --ink-0:  #faf8f3;  /* cream */
+  --ink-1:  #d4cec4;  /* warm off-white */
+  --ink-2:  #8a8278;  /* muted */
+  --ink-3:  #4a453f;  /* deep muted */
+
+  --amber:      #ff8c42;
+  --amber-soft: #ffb27d;
+  --gold:       #f5c77e;
+  --ember:      #e2522a;
+
+  /* Type */
+  --font-display: "Instrument Serif", "Times New Roman", serif;
+  --font-body:    "Inter Tight", system-ui, -apple-system, sans-serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, monospace;
+
+  /* Space */
+  --radius-sm: 10px;
+  --radius:    18px;
+  --radius-lg: 28px;
+
+  /* Shadow */
+  --shadow-amber: 0 20px 60px -20px rgba(255, 140, 66, 0.35);
+  --shadow-soft:  0 10px 40px -10px rgba(0, 0, 0, 0.5);
+
+  /* Layout */
+  --max: 1280px;
+  --pad:  clamp(20px, 4vw, 48px);
+}
+
+/* ========================================================================
+   BODY
+======================================================================== */
+body {
+  background: var(--bg-0);
+  color: var(--ink-0);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  position: relative;
+}
+
+/* Ambient gradient mesh — atmosphere */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 55% 40% at 12% 8%,  rgba(255, 140, 66, 0.10), transparent 60%),
+    radial-gradient(ellipse 45% 35% at 90% 30%, rgba(226, 82, 42, 0.08),  transparent 55%),
+    radial-gradient(ellipse 60% 40% at 50% 100%, rgba(245, 199, 126, 0.05), transparent 70%);
+}
+
+/* Grain overlay */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.4;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+main, nav, footer { position: relative; z-index: 2; }
+
+/* ========================================================================
+   TYPOGRAPHY UTILITIES
+======================================================================== */
+.display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+}
+.italic { font-style: italic; }
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+
+.label-mono {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+/* ========================================================================
+   LAYOUT
+======================================================================== */
+.container {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding-left: var(--pad);
+  padding-right: var(--pad);
+}
+
+section { padding: clamp(80px, 12vw, 160px) 0; }
+
+/* ========================================================================
+   BUTTONS
+======================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 28px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  transition: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  white-space: nowrap;
+  will-change: transform;
+}
+.btn-primary {
+  background: var(--amber);
+  color: var(--bg-0);
+  box-shadow: 0 0 0 0 rgba(255, 140, 66, 0.4);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px -8px rgba(255, 140, 66, 0.55);
+  background: var(--amber-soft);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--ink-0);
+  border: 1px solid var(--border);
+}
+.btn-ghost:hover {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+.btn svg { width: 16px; height: 16px; }
+
+/* ========================================================================
+   NAV
+======================================================================== */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 20px 0;
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.nav.scrolled {
+  padding: 12px 0;
+  background: rgba(10, 9, 8, 0.7);
+  backdrop-filter: blur(18px) saturate(1.4);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+  border-bottom: 1px solid var(--border);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.brand-mark {
+  width: 36px; height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--amber), var(--ember));
+  display: grid;
+  place-items: center;
+  box-shadow: 0 4px 20px -4px rgba(255, 140, 66, 0.5);
+}
+.brand-mark svg { width: 18px; height: 18px; color: var(--bg-0); }
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 22px;
+  letter-spacing: 0.01em;
+}
+.brand-sub {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-top: 3px;
+}
+.nav-links {
+  display: flex;
+  gap: 32px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-1);
+}
+.nav-links a { transition: color 0.25s; }
+.nav-links a:hover { color: var(--amber); }
+.nav-cta { display: flex; align-items: center; gap: 12px; }
+.call-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  background: var(--amber);
+  color: var(--bg-0);
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 13px;
+  transition: all 0.3s;
+}
+.call-btn:hover {
+  background: var(--amber-soft);
+  transform: translateY(-1px);
+}
+.call-btn .pulse-dot {
+  width: 8px; height: 8px;
+  background: var(--bg-0);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+.nav-toggle {
+  display: none;
+  width: 40px; height: 40px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+}
+.nav-toggle svg { width: 16px; height: 16px; }
+
+.mobile-menu {
+  display: none;
+  padding: 24px var(--pad);
+  border-top: 1px solid var(--border);
+  background: rgba(10, 9, 8, 0.95);
+  backdrop-filter: blur(18px);
+}
+.mobile-menu.open { display: block; }
+.mobile-menu a {
+  display: block;
+  padding: 12px 0;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border);
+}
+.mobile-menu a:last-child { border-bottom: none; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.85); }
+}
+
+/* ========================================================================
+   HERO — bento
+======================================================================== */
+.hero {
+  min-height: 100vh;
+  padding-top: 140px;
+  padding-bottom: 60px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(255, 140, 66, 0.06);
+  border: 1px solid var(--border-strong);
+  margin-bottom: 32px;
+  width: fit-content;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+.hero-status .dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--amber);
+  box-shadow: 0 0 10px var(--amber);
+  animation: pulse 2s infinite;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(3.2rem, 10vw, 8rem);
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+  font-weight: 400;
+  margin: 0 0 32px;
+}
+.hero-title .accent {
+  color: var(--amber);
+}
+.hero-title .italic {
+  font-style: italic;
+  color: var(--ink-1);
+}
+.hero-title .tiny {
+  display: block;
+  font-family: var(--font-body);
+  font-size: clamp(0.85rem, 1.5vw, 1.1rem);
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  margin-top: 24px;
+  max-width: 520px;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Bento grid */
+.bento {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-auto-rows: minmax(120px, auto);
+  gap: 14px;
+  margin-top: 60px;
+}
+.bento-item {
+  background: var(--bg-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.bento-item:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-3px);
+}
+
+.bento-hero {
+  grid-column: span 3;
+  grid-row: span 2;
+  padding: 0;
+  min-height: 320px;
+  background: #000;
+}
+.bento-hero img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  opacity: 0.85;
+  transition: transform 0.8s;
+}
+.bento-hero:hover img { transform: scale(1.04); }
+.bento-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10, 9, 8, 0.95) 0%, transparent 55%);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.bento-hero-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 8px;
+}
+.bento-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 1;
+}
+
+.bento-stat { grid-column: span 2; display: flex; flex-direction: column; justify-content: space-between; }
+.bento-stat .num {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 5vw, 4rem);
+  line-height: 1;
+  color: var(--amber);
+}
+.bento-stat .num-sub {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--ink-1);
+  margin-left: 4px;
+}
+
+.bento-quote {
+  grid-column: span 2;
+  grid-row: span 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.bento-quote p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.3rem;
+  line-height: 1.35;
+  color: var(--ink-0);
+  margin: 0;
+}
+.bento-quote footer {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  margin-top: 12px;
+}
+.stars { display: flex; gap: 2px; color: var(--amber); margin-bottom: 8px; }
+.stars svg { width: 14px; height: 14px; fill: currentColor; }
+
+.bento-cta {
+  grid-column: span 3;
+  background: linear-gradient(135deg, rgba(255, 140, 66, 0.1), rgba(226, 82, 42, 0.05));
+  border: 1px solid var(--border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.bento-cta-text {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.4rem;
+  line-height: 1.2;
+}
+
+/* ========================================================================
+   MARQUEE
+======================================================================== */
+.marquee {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 24px 0;
+  overflow: hidden;
+  background: rgba(20, 17, 15, 0.4);
+  position: relative;
+  z-index: 2;
+}
+.marquee-track {
+  display: flex;
+  gap: 48px;
+  width: max-content;
+  animation: scroll-x 40s linear infinite;
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  color: var(--ink-1);
+}
+.marquee-item { display: flex; align-items: center; gap: 48px; }
+.marquee-item svg { width: 24px; height: 24px; color: var(--amber); }
+@keyframes scroll-x {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ========================================================================
+   ABOUT
+======================================================================== */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 80px;
+  align-items: center;
+}
+.about-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1;
+  margin: 16px 0 0;
+  letter-spacing: -0.02em;
+}
+.about-title .accent { color: var(--amber); }
+.about-title .italic { font-style: italic; color: var(--ink-1); }
+.about-body p {
+  color: var(--ink-1);
+  font-size: 1.05rem;
+  line-height: 1.75;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+.about-body strong { color: var(--amber); font-weight: 500; }
+
+.features-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 36px;
+}
+.feature {
+  padding: 20px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.3s;
+}
+.feature:hover {
+  border-color: var(--border-strong);
+  background: rgba(255, 140, 66, 0.03);
+}
+.feature svg { width: 20px; height: 20px; color: var(--amber); margin-bottom: 12px; }
+.feature-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-1);
+}
+
+/* ========================================================================
+   MENU
+======================================================================== */
+.menu-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+.menu-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  line-height: 0.95;
+  margin: 16px 0 0;
+  letter-spacing: -0.02em;
+}
+.menu-title .accent { color: var(--amber); }
+.menu-title .italic { font-style: italic; color: var(--ink-1); }
+.menu-sub {
+  max-width: 320px;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 12px;
+  margin-bottom: 48px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 12px 22px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  transition: all 0.3s;
+  background: transparent;
+  min-height: 62px;
+}
+.tab:hover {
+  border-color: var(--border-strong);
+  color: var(--ink-0);
+}
+.tab.active {
+  background: var(--amber);
+  border-color: var(--amber);
+  color: var(--bg-0);
+}
+.tab-label {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+.tab-tag {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-top: 4px;
+}
+.tab.active .tab-tag { color: rgba(10, 9, 8, 0.7); }
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.dish {
+  background: var(--bg-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fade-in-up 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+.dish:hover {
+  transform: translateY(-6px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-amber);
+}
+.dish:hover .dish-img img { transform: scale(1.08); }
+.dish-img {
+  aspect-ratio: 5 / 4;
+  background: linear-gradient(135deg, var(--bg-2), var(--bg-1));
+  overflow: hidden;
+  position: relative;
+}
+.dish-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.dish-img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(20, 17, 15, 0.7), transparent 40%);
+}
+.dish-badge {
+  position: absolute;
+  top: 14px; left: 14px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(10, 9, 8, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-strong);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--amber);
+  z-index: 2;
+}
+.dish-price {
+  position: absolute;
+  top: 14px; right: 14px;
+  width: 58px; height: 58px;
+  border-radius: 50%;
+  background: var(--amber);
+  color: var(--bg-0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  z-index: 2;
+  font-weight: 600;
+}
+.dish-price .currency {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  margin-bottom: 1px;
+}
+.dish-price .value {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+}
+.dish-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+.dish-name {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  line-height: 1.1;
+  margin: 0;
+  letter-spacing: -0.01em;
+  transition: color 0.3s;
+}
+.dish:hover .dish-name { color: var(--amber); }
+.dish-desc {
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 300;
+}
+.dish-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+}
+.dish-foot .order-hint {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+.dish-foot .arrow {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  display: grid; place-items: center;
+  transition: all 0.3s;
+}
+.dish:hover .dish-foot .arrow {
+  background: var(--amber);
+  border-color: var(--amber);
+  color: var(--bg-0);
+}
+.dish-foot .arrow svg { width: 14px; height: 14px; }
+
+@keyframes fade-in-up {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ========================================================================
+   EXPERIENCE TRIO
+======================================================================== */
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.exp-card {
+  padding: 40px 32px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-1);
+  transition: all 0.4s;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 280px;
+}
+.exp-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-4px);
+}
+.exp-card-icon {
+  width: 52px; height: 52px;
+  border-radius: 14px;
+  background: rgba(255, 140, 66, 0.08);
+  border: 1px solid var(--border-strong);
+  display: grid; place-items: center;
+}
+.exp-card-icon svg { width: 22px; height: 22px; color: var(--amber); }
+.exp-card-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+.exp-card h3 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  line-height: 1.05;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+.exp-card p {
+  color: var(--ink-1);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 300;
+}
+
+/* ========================================================================
+   FIND US
+======================================================================== */
+.find-grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 40px;
+  align-items: stretch;
+}
+.find-info {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.find-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4.2rem);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  margin: 16px 0 0;
+}
+.find-title .accent { color: var(--amber); }
+.find-title .italic { font-style: italic; color: var(--ink-1); }
+
+.info-list { display: flex; flex-direction: column; gap: 4px; }
+.info-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+}
+.info-item:last-child { border-bottom: 1px solid var(--border); }
+.info-icon {
+  width: 40px; height: 40px;
+  border-radius: 12px;
+  background: rgba(255, 140, 66, 0.06);
+  border: 1px solid var(--border-strong);
+  display: grid; place-items: center;
+  flex-shrink: 0;
+}
+.info-icon svg { width: 18px; height: 18px; color: var(--amber); }
+.info-content { flex: 1; }
+.info-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  margin-bottom: 6px;
+}
+.info-value {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  line-height: 1.3;
+  color: var(--ink-0);
+}
+.info-value .hours-big {
+  display: block;
+  color: var(--amber);
+  font-size: 1.8rem;
+  margin-bottom: 4px;
+}
+.info-value.phone { font-size: 1.4rem; color: var(--amber); }
+
+.find-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+.btn-whatsapp {
+  background: transparent;
+  border: 1px solid rgba(37, 211, 102, 0.6);
+  color: #25D366;
+}
+.btn-whatsapp:hover {
+  background: #25D366;
+  color: var(--bg-0);
+}
+
+.map-wrap {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-1);
+  position: relative;
+  min-height: 520px;
+}
+.map-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.map-card {
+  position: absolute;
+  bottom: 24px; left: 24px;
+  max-width: 280px;
+  padding: 20px;
+  background: rgba(10, 9, 8, 0.85);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  z-index: 2;
+}
+.map-card-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+.map-card-head svg { width: 16px; height: 16px; color: var(--amber); }
+.map-coords {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  margin-bottom: 14px;
+}
+.map-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--amber);
+}
+
+/* ========================================================================
+   FOOTER
+======================================================================== */
+.footer {
+  background: #050403;
+  border-top: 1px solid var(--border);
+  padding: 80px 0 32px;
+  position: relative;
+  z-index: 2;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr;
+  gap: 60px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--border);
+}
+.footer-brand .brand { margin-bottom: 20px; }
+.footer-brand p {
+  max-width: 380px;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  font-weight: 300;
+}
+.socials { display: flex; gap: 10px; margin-top: 24px; }
+.social-link {
+  width: 42px; height: 42px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  display: grid; place-items: center;
+  transition: all 0.3s;
+}
+.social-link:hover {
+  background: var(--amber);
+  border-color: var(--amber);
+  color: var(--bg-0);
+}
+.social-link svg { width: 16px; height: 16px; }
+
+.footer-col h4 {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin: 0 0 18px;
+  font-weight: 500;
+}
+.footer-col ul li { margin-bottom: 12px; }
+.footer-col ul a {
+  color: var(--ink-1);
+  font-size: 0.95rem;
+  transition: color 0.25s;
+}
+.footer-col ul a:hover { color: var(--amber); }
+
+.footer-contact-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  color: var(--ink-1);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  font-weight: 300;
+}
+.footer-contact-item svg { width: 16px; height: 16px; color: var(--amber); flex-shrink: 0; margin-top: 3px; }
+.footer-contact-item a:hover { color: var(--amber); }
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-top: 28px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.footer-bottom .credit { display: flex; align-items: center; gap: 8px; }
+.footer-bottom .credit svg { width: 12px; height: 12px; color: var(--amber); }
+
+/* ========================================================================
+   REVEAL
+======================================================================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.9s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ========================================================================
+   RESPONSIVE
+======================================================================== */
+@media (max-width: 1024px) {
+  .nav-links { display: none; }
+  .nav-toggle { display: flex; }
+
+  .bento { grid-template-columns: repeat(4, 1fr); }
+  .bento-hero { grid-column: span 4; min-height: 280px; }
+  .bento-stat { grid-column: span 2; }
+  .bento-quote { grid-column: span 2; }
+  .bento-cta { grid-column: span 4; }
+
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .menu-head { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .menu-grid { grid-template-columns: repeat(2, 1fr); }
+  .exp-grid { grid-template-columns: 1fr; }
+  .find-grid { grid-template-columns: 1fr; }
+  .map-wrap { min-height: 420px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .footer-brand { grid-column: span 2; }
+}
+
+@media (max-width: 640px) {
+  :root { --pad: 20px; }
+
+  .call-btn .call-label { display: none; }
+  .call-btn { padding: 10px; width: 40px; height: 40px; justify-content: center; }
+
+  .brand-name { font-size: 18px; }
+  .hero { padding-top: 110px; }
+
+  .bento { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .bento-hero { grid-column: span 2; min-height: 240px; }
+  .bento-stat { grid-column: span 1; padding: 18px; }
+  .bento-stat .num { font-size: 2.4rem; }
+  .bento-quote { grid-column: span 2; padding: 20px; }
+  .bento-quote p { font-size: 1.1rem; }
+  .bento-cta { grid-column: span 2; padding: 22px; }
+  .bento-cta-text { font-size: 1.15rem; }
+
+  .menu-grid { grid-template-columns: 1fr; }
+  .features-row { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+  .feature { padding: 14px 10px; }
+  .feature-label { font-size: 9px; letter-spacing: 0.15em; }
+
+  .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+  .footer-brand { grid-column: span 1; }
+  .footer-bottom { flex-direction: column; text-align: center; gap: 10px; }
+
+  .btn { padding: 14px 22px; font-size: 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════════════════════════════ -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" aria-label="Hot Griller home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Hot Griller</span>
+        <span class="brand-sub">est · sharjah</span>
+      </span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#find">Find Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <a href="tel:+971501234567" class="call-btn" aria-label="Call now">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span class="call-label">Call Now</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#find">Find Us</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════════════════════════ -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="hero-status">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Open 24 Hours · Bu Tina, Sharjah</span>
+    </div>
+
+    <h1 class="hero-title">
+      The <span class="italic">ultimate</span>
+      <br />charcoal grill
+      <br /><span class="accent">experience</span>
+      <br />in Sharjah.
+      <span class="tiny">Where Arabic tradition meets open flame — slow-marinated meats, hand-rolled biryanis, and hand-squeezed juices.</span>
+    </h1>
+
+    <div class="hero-actions">
+      <a href="https://wa.me/971501234567" class="btn btn-primary">
+        Order Online
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </a>
+      <a href="#menu" class="btn btn-ghost">
+        View Menu
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+
+    <!-- Bento grid -->
+    <div class="bento reveal">
+      <!-- Hero image tile -->
+      <div class="bento-item bento-hero">
+        <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=1200&auto=format&fit=crop" alt="Charcoal-grilled chicken kebabs" loading="lazy" />
+        <div class="bento-hero-overlay">
+          <div class="bento-hero-label">Tonight on the grill</div>
+          <div class="bento-hero-title">Arabic Al Faham</div>
+        </div>
+      </div>
+
+      <!-- Stat -->
+      <div class="bento-item bento-stat">
+        <div class="label-mono">Always open</div>
+        <div class="num">24<span class="num-sub italic">/7</span></div>
+      </div>
+
+      <!-- Stat -->
+      <div class="bento-item bento-stat">
+        <div class="label-mono">Signature dishes</div>
+        <div class="num">50<span class="num-sub italic">+</span></div>
+      </div>
+
+      <!-- Quote -->
+      <div class="bento-item bento-quote">
+        <div>
+          <div class="stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7.5L12 16l-6.5 4.5 2-7.5L2 9h7z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7.5L12 16l-6.5 4.5 2-7.5L2 9h7z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7.5L12 16l-6.5 4.5 2-7.5L2 9h7z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7.5L12 16l-6.5 4.5 2-7.5L2 9h7z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7.5L12 16l-6.5 4.5 2-7.5L2 9h7z"/></svg>
+          </div>
+          <p>"Best shawarma in the emirate."</p>
+        </div>
+        <footer>— Local favourite · 4.7 rating</footer>
+      </div>
+
+      <!-- CTA tile -->
+      <div class="bento-item bento-cta">
+        <div class="bento-cta-text">
+          Three cuisines.<br/>
+          <span style="color: var(--amber);">One fire.</span>
+        </div>
+        <a href="#menu" class="btn btn-primary" style="padding: 12px 22px; font-size: 12px;">
+          Explore
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     MARQUEE
+═══════════════════════════════════════════════════════════════════ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-item">
+      <span>Charcoal Shawarma</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+      <span>Al Faham</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+      <span>Mix Grill Platter</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+      <span>Biryani Point</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+      <span>Fresh Juices</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+      <span>Delivery Ready</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+    </div>
+    <div class="marquee-item">
+      <span>Charcoal Shawarma</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+      <span>Al Faham</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+      <span>Mix Grill Platter</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+      <span>Biryani Point</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+      <span>Fresh Juices</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+      <span>Delivery Ready</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     ABOUT
+═══════════════════════════════════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="eyebrow">/ 01 — Our Story</div>
+        <h2 class="about-title">
+          In the heart of <span class="accent">Bu Tina,</span><br/>
+          something's always <span class="italic">sizzling.</span>
+        </h2>
+      </div>
+      <div class="about-body reveal">
+        <p>
+          Hot Griller began with a simple idea: real charcoal, real flavor,
+          no shortcuts. Tucked into Al Zahra'a Street, our kitchen has become
+          Sharjah's go-to for late-night cravings and family feasts alike.
+        </p>
+        <p>
+          We work across three traditions — <strong>Indian</strong>,
+          <strong>Arabic</strong>, and <strong>Continental</strong> — but one fire.
+          Whether it's a 3 AM shawarma run or a Friday mix-grill with the family,
+          we're here. Every hour. Every day.
+        </p>
+
+        <div class="features-row">
+          <div class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h.01M15 12h.01M12 18v-6M6 20V10M18 20V10M4 20h16M5 10h14l-1-4H6z"/></svg>
+            <div class="feature-label">Outdoor Seating</div>
+          </div>
+          <div class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v10h-2M1 3h15v13H1zM5.5 18.5A2.5 2.5 0 1 0 5.5 13.5a2.5 2.5 0 0 0 0 5zM18.5 18.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>
+            <div class="feature-label">Delivery</div>
+          </div>
+          <div class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <div class="feature-label">WhatsApp Order</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     MENU
+═══════════════════════════════════════════════════════════════════ -->
+<section id="menu" style="background: linear-gradient(to bottom, transparent, rgba(20, 17, 15, 0.4), transparent);">
+  <div class="container">
+    <div class="menu-head reveal">
+      <div>
+        <div class="eyebrow">/ 02 — The Menu</div>
+        <h2 class="menu-title">
+          Everything<br/>
+          <span class="italic accent">tastes better</span><br/>
+          on fire.
+        </h2>
+      </div>
+      <p class="menu-sub">
+        Scroll, tap, choose. All prices in AED. Tap any dish to order directly via WhatsApp.
+      </p>
+    </div>
+
+    <div class="tabs reveal" role="tablist">
+      <button class="tab active" data-cat="charcoal" role="tab">
+        <span class="tab-label">Charcoal Specials</span>
+        <span class="tab-tag">From the fire</span>
+      </button>
+      <button class="tab" data-cat="pasta" role="tab">
+        <span class="tab-label">Pasta &amp; Italian</span>
+        <span class="tab-tag">Slow-cooked comfort</span>
+      </button>
+      <button class="tab" data-cat="burgers" role="tab">
+        <span class="tab-label">Sandwiches &amp; Burgers</span>
+        <span class="tab-tag">Handheld heat</span>
+      </button>
+      <button class="tab" data-cat="biryani" role="tab">
+        <span class="tab-label">Biryani Point</span>
+        <span class="tab-tag">Spiced &amp; smoked</span>
+      </button>
+      <button class="tab" data-cat="juice" role="tab">
+        <span class="tab-label">Juice Bar</span>
+        <span class="tab-tag">Fresh &amp; frozen</span>
+      </button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     EXPERIENCE
+═══════════════════════════════════════════════════════════════════ -->
+<section>
+  <div class="container">
+    <div class="reveal" style="margin-bottom: 48px;">
+      <div class="eyebrow">/ 03 — The Experience</div>
+      <h2 class="about-title" style="margin-top: 16px;">
+        Three ways to<br/>
+        <span class="italic accent">enjoy us.</span>
+      </h2>
+    </div>
+
+    <div class="exp-grid">
+      <div class="exp-card reveal">
+        <div class="exp-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M5 10h14l-1-4H6zM12 18v-6"/></svg>
+        </div>
+        <div class="exp-card-num">Dine-in · 01</div>
+        <h3>Outdoor<br/>seating.</h3>
+        <p>Pull up a table, smell the coals. Casual, family-friendly, and open around the clock.</p>
+      </div>
+
+      <div class="exp-card reveal">
+        <div class="exp-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v10h-2M1 3h15v13H1zM5.5 18.5A2.5 2.5 0 1 0 5.5 13.5a2.5 2.5 0 0 0 0 5zM18.5 18.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>
+        </div>
+        <div class="exp-card-num">Delivery · 02</div>
+        <h3>Hot to your<br/>doorstep.</h3>
+        <p>Fast rider network across Sharjah. Piping-hot from the grill to your table — any hour you call.</p>
+      </div>
+
+      <div class="exp-card reveal">
+        <div class="exp-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <div class="exp-card-num">WhatsApp · 03</div>
+        <h3>One tap<br/>away.</h3>
+        <p>No apps, no forms. Message us, tell us what you want, and we'll handle the rest.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     FIND US
+═══════════════════════════════════════════════════════════════════ -->
+<section id="find">
+  <div class="container">
+    <div class="find-grid">
+      <div class="find-info reveal">
+        <div>
+          <div class="eyebrow">/ 04 — Find Us</div>
+          <h2 class="find-title">
+            Come <span class="accent">hungry.</span><br/>
+            Leave <span class="italic">happy.</span>
+          </h2>
+        </div>
+
+        <div class="info-list">
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="info-content">
+              <div class="info-label">Address</div>
+              <div class="info-value">
+                212, Al Zahra'a Street,<br/>
+                Bu Tina, Al Sharq, Sharjah.
+              </div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div class="info-content">
+              <div class="info-label">Hours</div>
+              <div class="info-value">
+                <span class="hours-big">Open 24 hours</span>
+                Seven days a week.
+              </div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="info-content">
+              <div class="info-label">Call / WhatsApp</div>
+              <a href="tel:+971501234567" class="info-value phone">+971 50 123 4567</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="find-actions">
+          <a href="https://maps.google.com/?q=Al+Zahra'a+Street+Bu+Tina+Sharjah" target="_blank" rel="noopener" class="btn btn-primary">
+            Get Directions
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a href="https://wa.me/971501234567" class="btn btn-whatsapp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="map-wrap reveal">
+        <svg class="map-svg" viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ff8c42" stroke-opacity="0.06" stroke-width="1"/>
+            </pattern>
+            <radialGradient id="pinGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%"   stop-color="#ff8c42" stop-opacity="0.45"/>
+              <stop offset="100%" stop-color="#ff8c42" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="mapBg" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#14110f"/>
+              <stop offset="100%" stop-color="#0a0908"/>
+            </linearGradient>
+          </defs>
+          <rect width="600" height="500" fill="url(#mapBg)"/>
+          <rect width="600" height="500" fill="url(#grid)"/>
+          <!-- Roads -->
+          <path d="M 0 220 Q 150 200 300 240 T 600 270" stroke="#2a2320" stroke-width="22" fill="none"/>
+          <path d="M 0 220 Q 150 200 300 240 T 600 270" stroke="#4a3a32" stroke-width="1.5" fill="none" stroke-dasharray="4 6"/>
+          <path d="M 310 0 L 330 500" stroke="#2a2320" stroke-width="18" fill="none"/>
+          <path d="M 310 0 L 330 500" stroke="#4a3a32" stroke-width="1.5" fill="none" stroke-dasharray="4 6"/>
+          <path d="M 100 0 Q 140 250 80 500" stroke="#1e1a17" stroke-width="10" fill="none"/>
+          <path d="M 500 0 Q 460 250 520 500" stroke="#1e1a17" stroke-width="10" fill="none"/>
+          <!-- Buildings -->
+          <g fill="#1a1614" stroke="#ff8c42" stroke-opacity="0.12">
+            <rect x="80"  y="90"  width="60" height="50" rx="2"/>
+            <rect x="160" y="80"  width="50" height="80" rx="2"/>
+            <rect x="230" y="110" width="70" height="60" rx="2"/>
+            <rect x="400" y="100" width="60" height="70" rx="2"/>
+            <rect x="480" y="80"  width="50" height="90" rx="2"/>
+            <rect x="60"  y="300" width="80" height="60" rx="2"/>
+            <rect x="180" y="320" width="60" height="70" rx="2"/>
+            <rect x="380" y="320" width="90" height="70" rx="2"/>
+            <rect x="490" y="300" width="70" height="90" rx="2"/>
+            <rect x="100" y="400" width="70" height="60" rx="2"/>
+            <rect x="200" y="420" width="60" height="60" rx="2"/>
+            <rect x="400" y="410" width="80" height="70" rx="2"/>
+          </g>
+          <!-- Pin glow -->
+          <circle cx="320" cy="245" r="90" fill="url(#pinGlow)"/>
+          <!-- Pulsing pin -->
+          <g transform="translate(320, 245)">
+            <circle r="22" fill="#ff8c42" opacity="0.25">
+              <animate attributeName="r" values="22;42;22" dur="2.2s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values="0.3;0;0.3" dur="2.2s" repeatCount="indefinite"/>
+            </circle>
+            <circle r="11" fill="#ff8c42"/>
+            <circle r="4"  fill="#0a0908"/>
+          </g>
+        </svg>
+
+        <div class="map-card">
+          <div class="map-card-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+            <span>Hot Griller</span>
+          </div>
+          <div class="map-coords">25.3573° N, 55.4033° E</div>
+          <a href="https://maps.google.com/?q=Al+Zahra'a+Street+Bu+Tina+Sharjah" target="_blank" rel="noopener" class="map-card-link">
+            Open in Google Maps
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════════════════════════ -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Hot Griller</span>
+            <span class="brand-sub">est · sharjah</span>
+          </span>
+        </a>
+        <p>Charcoal-grilled meats, fusion fast food, and fresh juices — served 24 hours a day in the heart of Bu Tina, Sharjah.</p>
+        <div class="socials">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://wa.me/971501234567" class="social-link" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#menu">Full Menu</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#find">Find Us</a></li>
+          <li><a href="https://wa.me/971501234567">Order Online</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>212, Al Zahra'a Street, Bu Tina, Sharjah, UAE</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <span>Open 24 hours · 7 days a week</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <a href="tel:+971501234567">+971 50 123 4567</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 Hot Griller Restaurant · All rights reserved</div>
+      <div class="credit">
+        <span>Crafted with</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+        <span>in Sharjah</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ========================================================================
+   NAV SCROLL EFFECT
+======================================================================== */
+const nav = document.getElementById('nav');
+const onScroll = () => {
+  if (window.scrollY > 30) nav.classList.add('scrolled');
+  else nav.classList.remove('scrolled');
+};
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+/* ========================================================================
+   MOBILE MENU
+======================================================================== */
+const toggle = document.getElementById('navToggle');
+const mobileMenu = document.getElementById('mobileMenu');
+toggle.addEventListener('click', () => {
+  const open = mobileMenu.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', open);
+});
+mobileMenu.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    mobileMenu.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  });
+});
+
+/* ========================================================================
+   MENU DATA + RENDER
+======================================================================== */
+const MENU = {
+  charcoal: [
+    { name: "Charcoal Shawarma", desc: "Slow-marinated chicken, flame-kissed on the spit, wrapped in saj bread with garlic toum.", price: 24, badge: "Signature", img: "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=900&auto=format&fit=crop" },
+    { name: "Chicken Kabab Arabic Al Faham", desc: "Authentic Al Faham — whole chicken charred over glowing charcoal, lemon & sumac.", price: 38, badge: "Chef's Pick", img: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=900&auto=format&fit=crop" },
+    { name: "Mix Grill Platter", desc: "Tikka, seekh, shish tawook, lamb chops — the whole grill, piled high.", price: 79, badge: "For Two", img: "https://images.unsplash.com/photo-1544025162-d76694265947?w=900&auto=format&fit=crop" }
+  ],
+  pasta: [
+    { name: "Chicken Pasta", desc: "Penne in slow-reduced cream with smoked chicken, parmesan, and cracked black pepper.", price: 32, badge: "Creamy", img: "https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5?w=900&auto=format&fit=crop" },
+    { name: "Beef Pasta", desc: "Savory strips of tender beef, garlic, tomato concasse, and fettuccine in a rich ragù.", price: 36, badge: "Hearty", img: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=900&auto=format&fit=crop" },
+    { name: "Prawns Pasta", desc: "Jumbo prawns sautéed in chili-butter, tossed with linguine and lemon zest.", price: 42, badge: "Seafood", img: "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=900&auto=format&fit=crop" }
+  ],
+  burgers: [
+    { name: "Francisco Sandwich", desc: "Grilled chicken, melted mozzarella, caramelized onions — pressed in sourdough.", price: 28, badge: "Fan Favorite", img: "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=900&auto=format&fit=crop" },
+    { name: "Zinker Combo", desc: "Double crispy chicken, house zinger sauce, pickles, fries & a drink.", price: 34, badge: "Combo", img: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900&auto=format&fit=crop" },
+    { name: "Jumbo Prawns Burger", desc: "Panko-crusted prawn patty, sriracha mayo, crisp slaw, brioche bun.", price: 39, badge: "New", img: "https://images.unsplash.com/photo-1550547660-d9450f859349?w=900&auto=format&fit=crop" }
+  ],
+  biryani: [
+    { name: "Grilled Biryani", desc: "Long-grain basmati, saffron, fried onions, topped with charcoal-grilled chicken.", price: 29, badge: "Signature", img: "https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=900&auto=format&fit=crop" },
+    { name: "Hammour Fillet Biryani", desc: "Gulf hammour fillet layered over fragrant rice, mint raita on the side.", price: 45, badge: "Seafood", img: "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=900&auto=format&fit=crop" },
+    { name: "Green Chilly Charcoal Biryani", desc: "Green chilli paste, charcoal-smoked chicken, coriander & mint — bold and fiery.", price: 34, badge: "Spicy", img: "https://images.unsplash.com/photo-1633945274405-b6c8b2b1d7e9?w=900&auto=format&fit=crop" }
+  ],
+  juice: [
+    { name: "Awar Qalb", desc: "Banana, strawberry, mango, and vanilla ice cream — the house heartthrob.", price: 22, badge: "Best Seller", img: "https://images.unsplash.com/photo-1622597467836-f3285f2131b8?w=900&auto=format&fit=crop" },
+    { name: "Burj Al Emarat", desc: "Creamy avocado layered with golden mango — a tall, towering classic.", price: 24, badge: "Iconic", img: "https://images.unsplash.com/photo-1623428187969-5da2dcea5eea?w=900&auto=format&fit=crop" },
+    { name: "Fresh Fruit Cuts", desc: "A chilled bowl of the season's freshest fruits — sliced to order.", price: 18, badge: "Light", img: "https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=900&auto=format&fit=crop" }
+  ]
+};
+
+const grid = document.getElementById('menuGrid');
+const tabs = document.querySelectorAll('.tab');
+const WHATSAPP = '971501234567';
+
+function renderMenu(cat) {
+  grid.innerHTML = '';
+  MENU[cat].forEach((item, i) => {
+    const msg = encodeURIComponent(`Hi Hot Griller, I'd like to order ${item.name}.`);
+    const a = document.createElement('a');
+    a.className = 'dish';
+    a.href = `https://wa.me/${WHATSAPP}?text=${msg}`;
+    a.style.animationDelay = `${i * 0.1}s`;
+    a.innerHTML = `
+      <div class="dish-img">
+        <span class="dish-badge">${item.badge}</span>
+        <div class="dish-price">
+          <span class="currency">AED</span>
+          <span class="value">${item.price}</span>
+        </div>
+        <img src="${item.img}" alt="${item.name}" loading="lazy" onerror="this.style.display='none'" />
+      </div>
+      <div class="dish-body">
+        <h3 class="dish-name">${item.name}</h3>
+        <p class="dish-desc">${item.desc}</p>
+        <div class="dish-foot">
+          <span class="order-hint">Order via WhatsApp</span>
+          <span class="arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </span>
+        </div>
+      </div>
+    `;
+    grid.appendChild(a);
+  });
+}
+
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    tabs.forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    renderMenu(tab.dataset.cat);
+  });
+});
+
+renderMenu('charcoal');
+
+/* ========================================================================
+   SCROLL REVEAL
+======================================================================== */
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+revealEls.forEach(el => io.observe(el));
+
+/* ========================================================================
+   SMOOTH SCROLL
+======================================================================== */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href');
+    if (id.length > 1) {
+      const target = document.querySelector(id);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+  });
+});
+</script>
+</body>
+</html>
